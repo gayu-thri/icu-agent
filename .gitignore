@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets / env
+.env
+.env.local
+*.pem
+*.key
+
+# Generated artifacts
+icu.duckdb
+chroma_db/
+evals/results.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Real patient data — NEVER commit, regardless of source.
+# PhysioNet / MIMIC / SSC PDFs all have data use agreements that prohibit
+# redistribution. Code lives in this repo; data lives on the user's machine.
+*.csv
+*.csv.gz
+*.psv
+*.parquet
+data/
+mimic-iv-*/
+mimic-*/
+physionet-*/
+rag/guideline.pdf

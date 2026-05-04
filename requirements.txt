@@ -1,0 +1,15 @@
+anthropic>=0.40.0
+boto3>=1.35.0
+mcp>=1.0.0
+duckdb>=1.0.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+gradio>=5.0.0
+python-dotenv>=1.0.0
+pypdf>=5.0.0
+langchain>=0.3.0
+langchain-anthropic>=0.3.0
+langchain-chroma>=0.1.4
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+langchain-text-splitters>=0.3.0

@@ -1,0 +1,76 @@
+Sepsis Recognition and Early Management — Educational Reference
+
+This document summarizes widely-taught criteria for recognizing sepsis in adult ICU
+patients. It is for educational use; clinical decisions should reference the current
+Surviving Sepsis Campaign (SSC) guidelines and local hospital protocols.
+
+SIRS criteria (Systemic Inflammatory Response Syndrome)
+A patient meets SIRS when two or more of the following are present:
+- Temperature greater than 38.0 C or less than 36.0 C
+- Heart rate greater than 90 beats per minute
+- Respiratory rate greater than 20 breaths per minute (or PaCO2 less than 32 mmHg)
+- White blood cell count greater than 12,000/mm3, less than 4,000/mm3, or greater than
+  10 percent immature bands
+
+Sepsis (Sepsis-2 framing)
+Sepsis is defined as SIRS plus a suspected or confirmed source of infection.
+
+Severe sepsis is sepsis accompanied by organ dysfunction, hypoperfusion, or hypotension.
+Markers include lactate above 2 mmol/L, oliguria, altered mental status, or acute lung
+injury.
+
+Septic shock is severe sepsis with persistent hypotension despite adequate fluid
+resuscitation, typically requiring vasopressors to maintain mean arterial pressure
+at or above 65 mmHg.
+
+qSOFA (quick Sepsis-related Organ Failure Assessment)
+A bedside screen for patients with suspected infection. Two or more of:
+- Respiratory rate at or above 22 breaths per minute
+- Altered mental status (Glasgow Coma Scale below 15)
+- Systolic blood pressure at or below 100 mmHg
+
+Two or more qSOFA points outside the ICU is associated with markedly higher in-hospital
+mortality and warrants escalation.
+
+Sepsis-3 organ dysfunction
+The Sepsis-3 framework defines sepsis as life-threatening organ dysfunction caused by
+a dysregulated host response to infection, operationalized as an acute increase in
+the SOFA score of 2 or more points.
+
+Common early warning signs in ICU patients
+- Tachycardia (rising heart rate trend)
+- Tachypnea (rising respiratory rate)
+- Trending hypotension, especially narrowing pulse pressure
+- Fever or new hypothermia
+- New confusion, agitation, or decreased responsiveness
+- Decreased urine output (less than 0.5 mL/kg/hr)
+- Mottled skin or prolonged capillary refill
+- Rising lactate
+
+Hour-1 bundle (Surviving Sepsis Campaign concept)
+Within the first hour of recognition, clinicians should generally:
+- Measure lactate; remeasure if initial value is greater than 2 mmol/L
+- Obtain blood cultures before administering antibiotics
+- Administer broad-spectrum antibiotics
+- Begin rapid administration of 30 mL/kg crystalloid for hypotension or lactate at or
+  above 4 mmol/L
+- Apply vasopressors if hypotension persists during or after fluid resuscitation, to
+  keep mean arterial pressure at or above 65 mmHg
+
+Special considerations
+- Elderly patients may present without fever; hypothermia is concerning
+- Immunocompromised patients can deteriorate rapidly with subtle vital sign changes
+- Post-surgical patients are at higher risk; monitor for new tachycardia or rising
+  temperature
+- Lactate clearance trends matter more than a single value
+
+Differential considerations
+Not every SIRS-positive patient has sepsis. Trauma, pancreatitis, burns, and major
+surgery can produce SIRS without infection. Clinical context, suspected source of
+infection, and lactate trend should drive escalation.
+
+Documentation note for ICU dashboards
+Trends are more informative than point values. A patient whose heart rate has risen
+from 75 to 105 over 4 hours, with temperature climbing from 37.0 to 38.4 and systolic
+pressure falling from 125 to 102, is showing a classic deteriorating pattern even if
+no single value is critical at any moment.
